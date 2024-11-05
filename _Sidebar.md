@@ -1,5 +1,3 @@
-Start coding here:
-
+# Code!
 ***
-
-[Screen](https://github.com/MisterCheeeez/pilot-wasteofspace-unofficial/wiki/Screen)
+* [Screen](https://github.com/MisterCheeeez/pilot-wasteofspace-unofficial/wiki/Screen)
